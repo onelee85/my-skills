@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scenario_id": "08c8f29f-6f49-4464-b4b3-a1a9e90d41d0",
   "skill_id": "5bae149c-a696-4dc8-b969-2b3b111bdec4",
-  "sort_order": 6,
+  "sort_order": 5,
   "tools": {
     "codex": false,
     "cursor": true,
